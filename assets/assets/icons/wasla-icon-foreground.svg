@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="وصلة">
+    <g transform="translate(24,24) scale(0.30)">
+    <circle cx="100" cy="100" r="78" fill="none" stroke="#FFFFFF" stroke-width="19"/>
+  <path d="M100,50 C100,50 66,92 66,116 A34,34 0 0 0 134,116 C134,92 100,50 100,50 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
